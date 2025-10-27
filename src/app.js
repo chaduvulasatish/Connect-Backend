@@ -6,5 +6,5 @@ app.use("/test", (req, res) => {
 });
 
 app.listen(7777, () => {
-  console.log("server is successfully running on port 7777");
+  console.log("server is successfully listening on port 7777");
 });
